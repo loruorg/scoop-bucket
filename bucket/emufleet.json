@@ -1,13 +1,13 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Android emulator manager",
     "homepage": "https://emufleet.com/",
     "license": "MIT",
     "notes": "This copy does not update itself. Run 'scoop update emufleet'.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/loruorg/emufleet/releases/download/v0.1.0/EmuFleet_0.1.0_x64-portable.zip",
-            "hash": "5a23758959328ec428bb904e22e278fcf01be52f02dac7ca06f49de1fe2d97b8"
+            "url": "https://github.com/loruorg/emufleet/releases/download/v0.2.0/EmuFleet_0.2.0_x64-portable.zip",
+            "hash": "4a76df420a98dadd82e2b85a056bd7d41bade498da69e2e10b42250957307d22"
         }
     },
     "extract_dir": "EmuFleet",
